@@ -1,0 +1,4 @@
+Identity,Original Circuit,Simplified Circuit,Original Gates,Simplified Gates,Original Depth,Simplified Depth,Gate Reduction (%),Depth Reduction (%),Equivalence Verified
+X × X = I,X-X,Identity,2,0,2,0,100.0,100.0,True
+H × H = I,H-H,Identity,2,0,2,0,100.0,100.0,True
+H × X × H = Z,H-X-H,Z,3,1,3,1,66.66666666666666,66.66666666666666,True

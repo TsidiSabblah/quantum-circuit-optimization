@@ -1,0 +1,40 @@
+QUANTUM CIRCUIT OPTIMIZATION REPORT
+==================================================
+
+1. OBJECTIVE
+Investigate resource reduction through manual quantum circuit simplification.
+
+2. METHODOLOGY
+Original circuits were synthesized using Classiq.
+Simplified circuits were constructed manually using known quantum gate identities.
+Unitary equivalence was independently verified using NumPy matrix calculations.
+
+3. EXPERIMENTAL RESULTS
+
+X × X = I
+Gate count: 2 -> 0
+Depth: 2 -> 0
+Gate reduction: 100.00%
+Depth reduction: 100.00%
+Equivalence verified: True
+
+H × H = I
+Gate count: 2 -> 0
+Depth: 2 -> 0
+Gate reduction: 100.00%
+Depth reduction: 100.00%
+Equivalence verified: True
+
+H × X × H = Z
+Gate count: 3 -> 1
+Depth: 3 -> 1
+Gate reduction: 66.67%
+Depth reduction: 66.67%
+Equivalence verified: True
+
+4. CONCLUSION
+All three tested gate identities were mathematically verified. Manual simplification reduced the measured gate count and circuit depth in each experiment.
+
+5. LIMITATIONS
+The simplified circuits were manually constructed. Automatic optimization by Classiq was not demonstrated.
+The results concern three small, single-qubit circuits and should not be generalized to larger circuits.
