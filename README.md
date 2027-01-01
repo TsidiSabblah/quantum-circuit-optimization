@@ -10,29 +10,26 @@ The objective is to demonstrate how manual circuit optimization can reduce circu
 
 Objectives
 
-- Construct quantum circuits using Classiq.
-- Examine redundant quantum gate sequences.
-- Apply known quantum gate identities to simplify circuits.
-- Measure circuit width, depth and gate count.
-- Verify mathematical equivalence using unitary matrices.
-- Quantify resource reductions.
-
+Construct quantum circuits using Classiq.
+Examine redundant quantum gate sequences.
+Apply known quantum gate identities to simplify circuits.
+Measure circuit width, depth and gate count.
+Verify mathematical equivalence using unitary matrices.
+Quantify resource reductions.
 Technologies
 
-- Python
-- Classiq Quantum Software Development Platform
-- NumPy
-- CSV
-
+Python
+Classiq Quantum Software Development Platform
+NumPy
+CSV
 Experimental Methodology
 
 The experiments followed three main stages:
 
-1. Circuit construction and synthesis: Original quantum circuits were constructed and synthesized using Classiq.
-2. Manual simplification: Equivalent, simplified circuits were constructed using established quantum gate identities.
-3. Verification and analysis: NumPy was used to compare the unitary matrices, while Classiq synthesis metrics were used to calculate resource reductions.
+Circuit construction and synthesis: Original quantum circuits were constructed and synthesized using Classiq.
+Manual simplification: Equivalent, simplified circuits were constructed using established quantum gate identities.
+Verification and analysis: NumPy was used to compare the unitary matrices, while Classiq synthesis metrics were used to calculate resource reductions.
 
-Experiments and Results
 Experiments and Results
 
 Experiment 1: Pauli-X Identity
@@ -97,40 +94,36 @@ Consolidated Results
 
 All three mathematical equivalence tests passed using NumPy unitary matrix comparisons.
 
-
 Key Findings
 
-1. Redundant quantum gate sequences can be simplified using established mathematical identities.
-2. Equivalent circuits can have substantially different gate counts and circuit depths.
-3. Mathematical verification is essential to ensure that simplification preserves the intended quantum operation.
-4. Resource analysis provides a quantitative way to evaluate circuit simplification.
-
+Redundant quantum gate sequences can be simplified using established mathematical identities.
+Equivalent circuits can have substantially different gate counts and circuit depths.
+Mathematical verification is essential to ensure that simplification preserves the intended quantum operation.
+Resource analysis provides a quantitative way to evaluate circuit simplification.
 Project Structure
 
 The repository contains:
 
-- "quantum_optimization_experiment_01.py" — Initial redundant X-gate experiment.
-- "quantum_optimization_experiment_02A.py" — Original two-X-gate circuit.
-- "quantum_optimization_experiment_02B.py" — Identity circuit comparison.
-- "quantum_optimization_experiment_03A.py" — Original two-Hadamard-gate circuit.
-- "quantum_optimization_experiment_03B.py" — Hadamard identity comparison.
-- "quantum_optimization_experiment_04.py" — Mathematical equivalence verification.
-- "quantum_optimization_experiment_05.py" — Initial resource reduction analysis.
-- "quantum_optimization_experiment_06A.py" — Original H-X-H circuit.
-- "quantum_optimization_experiment_06B.py" — Simplified Z circuit.
-- "quantum_optimization_experiment_06C.py" — Mathematical verification of H-X-H = Z.
-- "quantum_optimization_analysis.py" — Consolidated analysis.
-- "quantum_optimization_results.csv" — Consolidated experimental results.
-- "quantum_optimization_report.txt" — Technical report.
-
+"quantum_optimization_experiment_01.py" — Initial redundant X-gate experiment.
+"quantum_optimization_experiment_02A.py" — Original two-X-gate circuit.
+"quantum_optimization_experiment_02B.py" — Identity circuit comparison.
+"quantum_optimization_experiment_03A.py" — Original two-Hadamard-gate circuit.
+"quantum_optimization_experiment_03B.py" — Hadamard identity comparison.
+"quantum_optimization_experiment_04.py" — Mathematical equivalence verification.
+"quantum_optimization_experiment_05.py" — Initial resource reduction analysis.
+"quantum_optimization_experiment_06A.py" — Original H-X-H circuit.
+"quantum_optimization_experiment_06B.py" — Simplified Z circuit.
+"quantum_optimization_experiment_06C.py" — Mathematical verification of H-X-H = Z.
+"quantum_optimization_analysis.py" — Consolidated analysis.
+"quantum_optimization_results.csv" — Consolidated experimental results.
+"quantum_optimization_report.txt" — Technical report.
 Limitations
 
-- The simplified circuits were manually constructed using known quantum gate identities.
-- Automatic optimization by Classiq was not demonstrated.
-- The experiments involved three small, single-qubit circuit identities.
-- Resource measurements represent synthesized logical circuit metrics, not physical quantum hardware performance.
-- The results should not be generalized to larger circuits without further experiments.
-
+The simplified circuits were manually constructed using known quantum gate identities.
+Automatic optimization by Classiq was not demonstrated.
+The experiments involved three small, single-qubit circuit identities.
+Resource measurements represent synthesized logical circuit metrics, not physical quantum hardware performance.
+The results should not be generalized to larger circuits without further experiments.
 Conclusion
 
 This project demonstrates the application of mathematical quantum gate identities to circuit simplification, supported by quantum circuit synthesis and independent unitary equivalence verification.
