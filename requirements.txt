@@ -1,0 +1,2 @@
+classiq==1.42.1
+numpy
