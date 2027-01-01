@@ -33,20 +33,21 @@ The experiments followed three main stages:
 3. Verification and analysis: NumPy was used to compare the unitary matrices, while Classiq synthesis metrics were used to calculate resource reductions.
 
 Experiments and Results
+Experiments and Results
 
 Experiment 1: Pauli-X Identity
 
 Mathematical identity:
 
-X × X = I
+"X × X = I"
 
 Two consecutive Pauli-X gates return a qubit to its original state.
 
-Metric          Original    Simplified
---------------------------------------
-Gate count      2           0
-Circuit depth   2           0
-Circuit width   1           1
+Resource comparison
+
+- Gate count: 2 → 0
+- Circuit depth: 2 → 0
+- Circuit width: 1 → 1
 
 Gate reduction: 100%
 
@@ -56,15 +57,15 @@ Experiment 2: Hadamard Identity
 
 Mathematical identity:
 
-H × H = I
+"H × H = I"
 
 Applying the Hadamard gate twice produces the identity operation.
 
-Metric          Original    Simplified
---------------------------------------
-Gate count      2           0
-Circuit depth   2           0
-Circuit width   1           1
+Resource comparison
+
+- Gate count: 2 → 0
+- Circuit depth: 2 → 0
+- Circuit width: 1 → 1
 
 Gate reduction: 100%
 
@@ -74,15 +75,15 @@ Experiment 3: Hadamard Conjugation
 
 Mathematical identity:
 
-H × X × H = Z
+"H × X × H = Z"
 
 Three gates can be replaced by a single Pauli-Z gate while preserving the same unitary operation.
 
-Metric          Original    Simplified
---------------------------------------
-Gate count      3           1
-Circuit depth   3           1
-Circuit width   1           1
+Resource comparison
+
+- Gate count: 3 → 1
+- Circuit depth: 3 → 1
+- Circuit width: 1 → 1
 
 Gate reduction: 66.67%
 
@@ -90,13 +91,12 @@ Depth reduction: 66.67%
 
 Consolidated Results
 
-Identity       Original   Simplified   Gate Reduction   Depth Reduction
--------------------------------------------------------------------------
-X × X = I      2          0            100%             100%
-H × H = I      2          0            100%             100%
-H × X × H = Z  3          1            66.67%           66.67%
+- X × X = I: 2 gates → 0 gates; 100% gate reduction; 100% depth reduction.
+- H × H = I: 2 gates → 0 gates; 100% gate reduction; 100% depth reduction.
+- H × X × H = Z: 3 gates → 1 gate; 66.67% gate reduction; 66.67% depth reduction.
 
 All three mathematical equivalence tests passed using NumPy unitary matrix comparisons.
+
 
 Key Findings
 
