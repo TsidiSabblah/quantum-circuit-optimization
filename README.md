@@ -42,10 +42,11 @@ X × X = I
 
 Two consecutive Pauli-X gates return a qubit to its original state.
 
-Metric| Original| Simplified
-Gates| 2| 0
-Depth| 2| 0
-Width| 1| 1
+Metric          Original    Simplified
+--------------------------------------
+Gate count      2           0
+Circuit depth   2           0
+Circuit width   1           1
 
 Gate reduction: 100%
 
@@ -59,10 +60,11 @@ H × H = I
 
 Applying the Hadamard gate twice produces the identity operation.
 
-Metric| Original| Simplified
-Gates| 2| 0
-Depth| 2| 0
-Width| 1| 1
+Metric          Original    Simplified
+--------------------------------------
+Gate count      2           0
+Circuit depth   2           0
+Circuit width   1           1
 
 Gate reduction: 100%
 
@@ -76,10 +78,11 @@ H × X × H = Z
 
 Three gates can be replaced by a single Pauli-Z gate while preserving the same unitary operation.
 
-Metric| Original| Simplified
-Gates| 3| 1
-Depth| 3| 1
-Width| 1| 1
+Metric          Original    Simplified
+--------------------------------------
+Gate count      3           1
+Circuit depth   3           1
+Circuit width   1           1
 
 Gate reduction: 66.67%
 
@@ -87,10 +90,11 @@ Depth reduction: 66.67%
 
 Consolidated Results
 
-Identity| Original Gates| Simplified Gates| Gate Reduction| Depth Reduction
-X × X = I| 2| 0| 100%| 100%
-H × H = I| 2| 0| 100%| 100%
-H × X × H = Z| 3| 1| 66.67%| 66.67%
+Identity       Original   Simplified   Gate Reduction   Depth Reduction
+-------------------------------------------------------------------------
+X × X = I      2          0            100%             100%
+H × H = I      2          0            100%             100%
+H × X × H = Z  3          1            66.67%           66.67%
 
 All three mathematical equivalence tests passed using NumPy unitary matrix comparisons.
 
